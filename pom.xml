@@ -3,15 +3,14 @@
   <groupId>com.fkaratas</groupId>
   <artifactId>singletons</artifactId>
   <version>0.0.1-SNAPSHOT</version>
-  
+
   <properties>
   	<maven.compiler.source>11</maven.compiler.source>
   	<maven.compiler.target>11</maven.compiler.target>
-	<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-	
-	<dep.jmh.version>1.27</dep.jmh.version>
+	  <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+	  <dep.jmh.version>1.27</dep.jmh.version>
   </properties>
-  
+
   <dependencies>
   	<dependency>
   	  <groupId>org.openjdk.jmh</groupId>
